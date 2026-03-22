@@ -45,6 +45,14 @@ public class SlzAviationService {
                                 .toList();
     }
 
+    public Integer getTotalFlights(Direction direction) throws IOException {
+        handleFlightsUpdate(direction);
+        var flightsOpt = repository.findFirstByDirectionOrderByIdDesc(direction);
+        var flights = flightsOpt.orElse(null);
+        // add day filter
+        return objectMapper.readValue(flights.getFlights(), new TypeReference<List<Flight>>() {}).size();
+    }
+
     private void handleFlightsUpdate(Direction direction) throws IOException {
         var flightsOpt = repository.findFirstByDirectionOrderByIdDesc(direction);
 

@@ -33,4 +33,11 @@ public class SlzAviationTools {
 
         return slzAviationService.getFlightsByStatus(status, Direction.ARRIVING);
     }
+
+    @McpTool(name = "total-departing-flights-get", description = "Get the total flights scheduled to depart today from the city of São Luís in the state of Maranhão in Brazil")
+    public String getTotalDepartingFlights() throws IOException {
+        var total = slzAviationService.getTotalFlights(Direction.DEPARTING);
+
+        return String.format("The today's total departing flights from the city of São Luís in the state of Maranhão in Brazil is %d.", total);
+    }
 }
