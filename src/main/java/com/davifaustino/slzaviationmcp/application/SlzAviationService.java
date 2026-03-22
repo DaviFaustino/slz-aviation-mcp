@@ -3,6 +3,7 @@ package com.davifaustino.slzaviationmcp.application;
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.sql.Timestamp;
+import java.util.List;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
@@ -11,20 +12,38 @@ import org.springframework.stereotype.Service;
 import org.springframework.util.StreamUtils;
 
 import com.davifaustino.slzaviationmcp.enums.Direction;
+import com.davifaustino.slzaviationmcp.enums.Status;
+import com.davifaustino.slzaviationmcp.model.Flight;
 import com.davifaustino.slzaviationmcp.persistence.FlightsEntity;
 import com.davifaustino.slzaviationmcp.persistence.SlzAviationRepository;
+
+import tools.jackson.core.type.TypeReference;
+import tools.jackson.databind.ObjectMapper;
 
 @Service
 public class SlzAviationService {
 
     @Autowired
     private SlzAviationRepository repository;
+    @Autowired
+    private ObjectMapper objectMapper;
     private final Long thirtyMinutesMillis = 1000l * 60 * 30;
 
     @Value("classpath:departing-flights.txt")
     private Resource refreshedDepartingFlightsResource;
     @Value("classpath:arriving-flights.txt")
     private Resource refreshedArrivingFlightsResource;
+
+    public List<Flight> getFlightsByStatus(Status status, Direction direction) throws IOException {
+        handleFlightsUpdate(direction);
+        var flightsOpt = repository.findFirstByDirectionOrderByIdDesc(direction);
+        var flights = flightsOpt.orElse(null);
+
+        return objectMapper.readValue(flights.getFlights(), new TypeReference<List<Flight>>() {}).stream()
+                                .filter(flight -> flight.flight_status().equals(status.toString().toLowerCase()))
+                                // add day filter
+                                .toList();
+    }
 
     private void handleFlightsUpdate(Direction direction) throws IOException {
         var flightsOpt = repository.findFirstByDirectionOrderByIdDesc(direction);
