@@ -1,0 +1,162 @@
+[
+    {
+        "flight_date": "2026-03-21",
+        "flight_status": "scheduled",
+        "departure": {
+            "airport": "Guararapes International",
+            "timezone": "America/Recife",
+            "iata": "REC",
+            "icao": "SBRF",
+            "terminal": null,
+            "gate": "06",
+            "delay": null,
+            "scheduled": "20xx-xx-xxT22:35:00+00:00",
+            "estimated": "20xx-xx-xxT22:35:00+00:00",
+            "actual": null,
+            "estimated_runway": null,
+            "actual_runway": null
+        },
+        "arrival": {
+            "airport": "Marechal Cunha Machado",
+            "timezone": "America/Fortaleza",
+            "iata": "SLZ",
+            "icao": "SBSL",
+            "terminal": null,
+            "gate": null,
+            "baggage": null,
+            "scheduled": "20xx-xx-xxT00:35:00+00:00",
+            "delay": null,
+            "estimated": null,
+            "actual": null,
+            "estimated_runway": null,
+            "actual_runway": null
+        },
+        "airline": {
+            "name": "Azul",
+            "iata": "AD",
+            "icao": "AZU"
+        },
+        "flight": {
+            "number": "4477",
+            "iata": "AD4477",
+            "icao": "AZU4477",
+            "codeshared": null
+        },
+        "aircraft": {
+            "registration": null,
+            "iata": null,
+            "icao": null,
+            "icao24": "E4929C"
+        },
+        "live": null
+    },
+    {
+        "flight_date": "2026-03-21",
+        "flight_status": "active",
+        "departure": {
+            "airport": "Val De Cans",
+            "timezone": "America/Belem",
+            "iata": "BEL",
+            "icao": "SBBE",
+            "terminal": null,
+            "gate": null,
+            "delay": null,
+            "scheduled": "20xx-xx-xxT13:20:00+00:00",
+            "estimated": "20xx-xx-xxT13:20:00+00:00",
+            "actual": "20xx-xx-xxT13:34:00+00:00",
+            "estimated_runway": "20xx-xx-xxT13:34:00+00:00",
+            "actual_runway": "20xx-xx-xxT13:34:00+00:00"
+        },
+        "arrival": {
+            "airport": "Marechal Cunha Machado",
+            "timezone": "America/Fortaleza",
+            "iata": "SLZ",
+            "icao": "SBSL",
+            "terminal": null,
+            "gate": null,
+            "baggage": null,
+            "scheduled": "20xx-xx-xxT14:25:00+00:00",
+            "delay": 15,
+            "estimated": "20xx-xx-xxT14:23:00+00:00",
+            "actual": null,
+            "estimated_runway": null,
+            "actual_runway": null
+        },
+        "airline": {
+            "name": "Azul",
+            "iata": "AD",
+            "icao": "AZU"
+        },
+        "flight": {
+            "number": "2620",
+            "iata": "AD2620",
+            "icao": "AZU2620",
+            "codeshared": null
+        },
+        "aircraft": {
+            "registration": null,
+            "iata": null,
+            "icao": null,
+            "icao24": "E494F7"
+        },
+        "live": null
+    },
+    {
+        "flight_date": "2026-03-20",
+        "flight_status": "landed",
+        "departure": {
+            "airport": "Galeao Antonio Carlos Jobim",
+            "timezone": "America/Sao_Paulo",
+            "iata": "GIG",
+            "icao": "SBGL",
+            "terminal": "2",
+            "gate": null,
+            "delay": null,
+            "scheduled": "20xx-xx-xxT23:05:00+00:00",
+            "estimated": "20xx-xx-xxT23:05:00+00:00",
+            "actual": "20xx-xx-xxT23:26:00+00:00",
+            "estimated_runway": "20xx-xx-xxT23:26:00+00:00",
+            "actual_runway": "20xx-xx-xxT23:26:00+00:00"
+        },
+        "arrival": {
+            "airport": "Marechal Cunha Machado",
+            "timezone": "America/Fortaleza",
+            "iata": "SLZ",
+            "icao": "SBSL",
+            "terminal": null,
+            "gate": null,
+            "baggage": null,
+            "scheduled": "20xx-xx-xxT02:35:00+00:00",
+            "delay": null,
+            "estimated": "20xx-xx-xxT02:17:00+00:00",
+            "actual": "20xx-xx-xxT02:17:00+00:00",
+            "estimated_runway": "20xx-xx-xxT02:17:00+00:00",
+            "actual_runway": "20xx-xx-xxT02:17:00+00:00"
+        },
+        "airline": {
+            "name": "Aerolineas Argentinas",
+            "iata": "AR",
+            "icao": "ARG"
+        },
+        "flight": {
+            "number": "7626",
+            "iata": "AR7626",
+            "icao": "ARG7626",
+            "codeshared": {
+                "airline_name": "gol",
+                "airline_iata": "g3",
+                "airline_icao": "glo",
+                "flight_number": "2136",
+                "flight_iata": "g32136",
+                "flight_icao": "glo2136"
+            }
+        },
+        "aircraft": {
+            "registration": null,
+            "iata": null,
+            "icao": null,
+            "icao24": "E481D8"
+        },
+        "live": null
+    }
+]

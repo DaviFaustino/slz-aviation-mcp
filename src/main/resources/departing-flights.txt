@@ -1,0 +1,116 @@
+[
+    {
+        "flight_date": "2026-03-19",
+        "flight_status": "scheduled",
+        "departure": {
+            "airport": "Marechal Cunha Machado",
+            "timezone": "America/Fortaleza",
+            "iata": "SLZ",
+            "icao": "SBSL",
+            "terminal": null,
+            "gate": "1",
+            "delay": null,
+            "scheduled": "20xx-xx-xxT20:50:00+00:00",
+            "estimated": "20xx-xx-xxT20:50:00+00:00",
+            "actual": null,
+            "estimated_runway": null,
+            "actual_runway": null
+        },
+        "arrival": {
+            "airport": "Aeroporto Internacional Guarulhos",
+            "timezone": "America/Sao_Paulo",
+            "iata": "GRU",
+            "icao": "SBGR",
+            "terminal": "2",
+            "gate": null,
+            "baggage": null,
+            "scheduled": "20xx-xx-xxT00:25:00+00:00",
+            "delay": null,
+            "estimated": null,
+            "actual": null,
+            "estimated_runway": null,
+            "actual_runway": null
+        },
+        "airline": {
+            "name": "LATAM Airlines",
+            "iata": "LA",
+            "icao": "LAN"
+        }
+    },
+    {
+        "flight_date": "2026-03-19",
+        "flight_status": "active",
+        "departure": {
+            "airport": "Marechal Cunha Machado",
+            "timezone": "America/Fortaleza",
+            "iata": "SLZ",
+            "icao": "SBSL",
+            "terminal": null,
+            "gate": "1",
+            "delay": null,
+            "scheduled": "20xx-xx-xxT18:35:00+00:00",
+            "estimated": "20xx-xx-xxT18:35:00+00:00",
+            "actual": "20xx-xx-xxT18:36:00+00:00",
+            "estimated_runway": "20xx-xx-xxT18:36:00+00:00",
+            "actual_runway": "20xx-xx-xxT18:36:00+00:00"
+        },
+        "arrival": {
+            "airport": "Aeroporto Internacional Guarulhos",
+            "timezone": "America/Sao_Paulo",
+            "iata": "GRU",
+            "icao": "SBGR",
+            "terminal": "2",
+            "gate": null,
+            "baggage": null,
+            "scheduled": "20xx-xx-xxT22:10:00+00:00",
+            "delay": null,
+            "estimated": "20xx-xx-xxT21:49:00+00:00",
+            "actual": null,
+            "estimated_runway": null,
+            "actual_runway": null
+        },
+        "airline": {
+            "name": "LATAM Airlines",
+            "iata": "LA",
+            "icao": "LAN"
+        }
+    },
+    {
+        "flight_date": "2026-03-18",
+        "flight_status": "landed",
+        "departure": {
+            "airport": "Marechal Cunha Machado",
+            "timezone": "America/Fortaleza",
+            "iata": "SLZ",
+            "icao": "SBSL",
+            "terminal": null,
+            "gate": "1",
+            "delay": null,
+            "scheduled": "20xx-xx-xxT15:05:00+00:00",
+            "estimated": "20xx-xx-xxT15:05:00+00:00",
+            "actual": "20xx-xx-xxT15:13:00+00:00",
+            "estimated_runway": "20xx-xx-xxT15:13:00+00:00",
+            "actual_runway": "20xx-xx-xxT15:13:00+00:00"
+        },
+        "arrival": {
+            "airport": "Val De Cans",
+            "timezone": "America/Belem",
+            "iata": "BEL",
+            "icao": "SBBE",
+            "terminal": null,
+            "gate": null,
+            "baggage": null,
+            "scheduled": "20xx-xx-xxT16:15:00+00:00",
+            "delay": null,
+            "estimated": "20xx-xx-xxT16:10:00+00:00",
+            "actual": "20xx-xx-xxT16:15:00+00:00",
+            "estimated_runway": "20xx-xx-xxT16:15:00+00:00",
+            "actual_runway": "20xx-xx-xxT16:15:00+00:00"
+        },
+        "airline": {
+            "name": "Azul",
+            "iata": "AD",
+            "icao": "AZU"
+        }
+    }
+]
