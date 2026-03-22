@@ -25,4 +25,12 @@ public class SlzAviationTools {
 
         return slzAviationService.getFlightsByStatus(status, Direction.DEPARTING);
     }
+
+    @McpTool(name = "arriving-flights-get-by-status", description = "Get the flights scheduled to arrive today in the city of São Luís in the state of Maranhão in Brazil by flight status")
+    public List<Flight> getArrivingFlightsByStatus(
+            @McpToolParam(description = "The flight status (SCHEDULED, ACTIVE or LANDED)")
+            Status status) throws IOException {
+
+        return slzAviationService.getFlightsByStatus(status, Direction.ARRIVING);
+    }
 }
